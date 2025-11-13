@@ -1,0 +1,215 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+}
+
+h1,
+h2 {
+    font-family: "Shadows Into Light";
+    color: white;
+}
+
+p {
+    font-family: 'Open Sans';
+    color: white;
+    font-size: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    /* background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../images/backpack-mountain.jpg") no-repeat center/cover; */
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url("../images/backpack-mountain.jpg");
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.header__nav {
+    height: auto;
+    padding: 10px 0;
+}
+
+.nav__list {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0;
+}
+
+.nav__item {
+    list-style: none;
+    padding: 15px;
+}
+
+.nav__link {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    font-size: 18px;
+}
+
+.hero__title {
+    font-size: 5em;
+    margin-top: 200px;
+    margin-bottom: 0;
+}
+
+.hero__subtitle {
+    font-size: 2em;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+
+
+
+.hero__down-arrow {
+    height: 28px;
+    width: 28px;
+    margin-top: 26px;
+    fill: white;
+}
+
+
+.section__welcome {
+    height: 100vh;
+    background-color: #0F4C81;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome__title {
+    font-size: 2em;
+}
+
+.welcome__text {
+    text-align: center;
+    max-width: 50%;
+    margin-bottom: 70px;
+}
+
+.welcome__icons {
+    display: flex;
+    justify-content: space-evenly;
+    width: 50%;
+}
+
+.icon__passport {
+    height: 60px;
+    fill: #03A696;
+}
+
+.icon__passport:hover {
+    fill: #c20d0d
+}
+
+.icon__route {
+    height: 60px;
+    fill: #F2B705;
+}
+
+.icon__sign-post {
+    height: 60px;
+    fill: #C7D93D;
+}
+
+.section__countries {
+    background-color: #042645;
+}
+
+.countries__container {
+    display: flex;
+}
+
+.container__description {
+    padding: 50px;
+
+}
+
+.description__title {
+    display: inline-block;
+    margin: 0;
+    vertical-align: bottom;
+}
+
+.description__text {
+    border-top: 2px white solid;
+    margin-top: 42px;
+    padding-top: 16px;
+    text-align: justify;
+    width: 60vw;
+
+}
+
+.description__location-dot {
+    height: 2em;
+    fill: white;
+    padding-left: 24px;
+    margin-right: 16px;
+    vertical-align: center;
+}
+
+
+.container__images {
+    width: 40%;
+}
+
+
+
+footer {
+    background-color: #0F4C81;
+
+}
+
+.footer__container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ffffff56;
+}
+
+.contact__title {
+    margin: 20px 0px;
+}
+
+
+.footer-follow__icons {
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.footer-follow__icon {
+    height: 32px;
+    fill: white;
+}
+
+.footer__back-up-icon {
+    height: 2em;
+    position: absolute;
+    right: 66px;
+    fill: #ffffffd0;
+}
+
+.footer__copyright {
+    text-align: center;
+    padding: 10px 0;
+}
